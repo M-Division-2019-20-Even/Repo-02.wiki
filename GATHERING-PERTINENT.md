@@ -1,6 +1,16 @@
-# PIANO BOT
+# GATHERING PERTINENT
+## INTRODUCTION 
+TODAY ROBOTS ARE WIDELY USED IN MANY FIELDS AND DISCIPLINES.A ROBOT IS A MACHINE,ESPECIALLY ONE PROGRAMMABLE BY A COMPUTER,CAPABLE OF CARRYING OUT A COMPLEX SERIES OF ACTIONS AUTOMATICALLY.ROBOTS CAN BE GUIDED BY AN EXTERNAL CONTROL DEVISE OR THE CONTROL DEVICE OR THE CONTROL MAY BE EMBEDDED WITHIN.ROBOTS MAY BE CONSTRUCTED TO TAKE ON HUMAN FORM BUT MOST ROBOTS ARE MACHINES DESIGNED TO PREFORM A TASK WITH NO REGARD TO HOW THEY LOOK.
+## PERTINENT INFORMATION
+ROBOTS ARE ALSO CONTRIBUTING IN THE FIELD OF MUSIC.MUSICAL BOTS CAN BE CONSTRUCTED WHICH CAN PLAY ANY MUSICAL INSTRUMENT.IT CAN PLAY ANY KIND OF MUSIC OR TUNE AS PER REQUIREMENT OF THE USER OR THE USER.
+ # PIANO BOT
 |SlNo|Components or Parts|Mechanism or working principle|Links|
 |-|-|-|-|
-|1|1)ARDINO MEGA2560(E) 2)IR SENSOR(E) 3)DC MOTOR(M) 4)RELAY MODULE(E) 5)BREADBOARD(E) 6)STEPPER MOTOR(M) 7)STEPPER MOTOR DRIVER(M) 8)ADAPTER(E) 9)RESISTOR(E)| Moving Mechanism.IR sensor senses which key to be pressed.And the particular key is pressed by the arm |https://youtu.be/fmTIPdHvGRI
+|1)|ARDINO MEGA2560(E)|It is the microprocessor,graphic processing unit.|https://youtu.be/LdyRPON2jFE|
+|2)|DC MOTOR(E)|Converts electrical energy to mechanical energy.|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html|
+|3)|RELAY MODULE(E)|Electromagnet switch that is use to ON/OFF by low/high power signal|https://youtu.be/Ecllomn_3dl|
+|4)|BREADBOARD(E)|Gives an easy circuiting way|https://youtu.be/k9jcHB9tWko|
+|5)|STEPPER MOTOR(M)|Rotates cylindrical objects in steps.|https://youtu.be/eyqwLiowAiU|
+|6)|ADAPTER(E)|Converts electrical current recieved by the electrical outlet|| 
 
    ### M-mechanical components     E-electronic components
