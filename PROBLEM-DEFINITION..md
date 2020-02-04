@@ -8,7 +8,6 @@
 |What should be the battery backup?|2 hours|Constraint|
 |How much space is available to keep the machine?|1.5x1.5 feet|Constraint|
 |Where will you be keeping the machine?|Under a roof|Objective|
-|You need a start button or not?|Button should be there|Objective|
 |How many tunes do you want?|one tune|Constraint|
 |Which tune you want to listen?|Any melodious tune|Objective|
 |Do you want a portable machine?|Yes|Objective|
@@ -21,9 +20,8 @@
 |2|Bot to play piano|
 |3|Machine to run on battery|
 |4|Machine to be kept under a roof|
-|5|Button to start the tune|
-|6|Play a melodious tune|
-|7|It should be a portable machine|
+|5|Play a melodious tune|
+|6|It should be a portable machine|
 ### Problem Definition1.1
 Design a musical bot which plays a piano.The machine should run on battery. It should have a button to start the tune.It should play a melodious tune.It should be a portable machine.
 ### Identify Constraints
