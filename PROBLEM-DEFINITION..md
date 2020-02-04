@@ -26,8 +26,7 @@ Design a musical bot which plays a piano.It should play a melodious tune.It shou
 |-|-|
 |1|Space provided is 1.5x1.5 feet|
 |2|1 tune to be played|
-|3|Battery should be 2hours|
-|4|Budget is around Rs.3000|
+|3|Budget is around Rs.3000|
 ### Problem Definition1.2
 Design a musical bot which plays a piano.It should play a melodious tune.It should be a portable machine.The space provided is 1.5x1.5 feet. One tune to be played.The budget is around Rs.3000.
 ### Identify Functions
