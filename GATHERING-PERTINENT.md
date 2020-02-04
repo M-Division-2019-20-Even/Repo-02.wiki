@@ -3,6 +3,11 @@
 TODAY ROBOTS ARE WIDELY USED IN MANY FIELDS AND DISCIPLINES.A ROBOT IS A MACHINE,ESPECIALLY ONE PROGRAMMABLE BY A COMPUTER,CAPABLE OF CARRYING OUT A COMPLEX SERIES OF ACTIONS AUTOMATICALLY.ROBOTS CAN BE GUIDED BY AN EXTERNAL CONTROL DEVISE OR THE CONTROL DEVICE OR THE CONTROL MAY BE EMBEDDED WITHIN.ROBOTS MAY BE CONSTRUCTED TO TAKE ON HUMAN FORM BUT MOST ROBOTS ARE MACHINES DESIGNED TO PREFORM A TASK WITH NO REGARD TO HOW THEY LOOK.
 ## PERTINENT INFORMATION
 ROBOTS ARE ALSO CONTRIBUTING IN THE FIELD OF MUSIC.MUSICAL BOTS CAN BE CONSTRUCTED WHICH CAN PLAY ANY MUSICAL INSTRUMENT.IT CAN PLAY ANY KIND OF MUSIC OR TUNE AS PER REQUIREMENT OF THE USER OR THE USER.
+### EXISTING SOLUTIONS.
+1)https://youtu.be/fEdE2yXrAT8                                                                                                 
+2)https://youtu.be/ye8jFA3cZGs                                                               
+3)https://youtu.be/HhSdWFgfHUc                                       
+4)https://youtu.be/FcgFfY4fVqU    
  # PIANO BOT
 |SlNo|Components or Parts|Mechanism or working principle|Links|
 |-|-|-|-|
@@ -14,3 +19,8 @@ ROBOTS ARE ALSO CONTRIBUTING IN THE FIELD OF MUSIC.MUSICAL BOTS CAN BE CONSTRUCT
 |6)|ADAPTER(E)|Converts electrical current recieved by the electrical outlet|| 
 
    ### M-mechanical components     E-electronic components
+### DIY PROJECTS:
+https://makezine.com/2016/04/04/arduino-powered-midi-robot-orchestra/                                  
+https://www.instructables.com/id/Electric-Analog-Piano/                                  
+https://www.instructables.com/id/DIY-Arduino-Based-Continuous-Touch-Piano/                      
+https://www.instructables.com/id/Riley-Dufts-Electric-Light-Piano/               
