@@ -32,7 +32,7 @@ Design a musical bot which plays a piano.The machine should run on battery. It s
 |3|Battery should be 2hours|
 |4|Budget is around Rs.3000|
 ### Problem Definition1.2
-Design a musical bot which plays a piano.The machine should run on battery. It should have a button to start the tune.It should play a melodious tune.It should be a portable machine.The space provided is 1.5x1.5 feet. One tune to be played. Battery backup should be of 2 hours.The budget is around Rs.3000.
+Design a musical bot which plays a piano.The machine should run on battery.It should play a melodious tune.It should be a portable machine.The space provided is 1.5x1.5 feet. One tune to be played. Battery backup should be of 2 hours.The budget is around Rs.3000.
 ### Identify Functions
 |SlNo|Functions|
 |-|-|
