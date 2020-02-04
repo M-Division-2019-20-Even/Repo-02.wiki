@@ -30,3 +30,5 @@
 2. Key handling unit.
 3. Power system.
 4. Coding system.
+### MORPHOLOGICAL CHART
+![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/Screenshot%20(2).png)
