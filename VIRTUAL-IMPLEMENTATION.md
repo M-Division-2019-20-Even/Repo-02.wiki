@@ -40,4 +40,17 @@ step 5: STOP.
 ### SUB-SYSTEM:DRIVING UNIT.
 ![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/Screenshot_20200414-185454.png)
 ### ENTIRE SYSTEM.                            
-![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/Screenshot_20200414-185424.png)                                                                                     
+![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/Screenshot_20200414-185424.png)              
+# BILL OF MATERIALS.
+|Sl.No|Material|Quantity|
+|-|-|-|
+|1|10mm foam sheet(60x60)|1|
+|2|12mm foam sheet(60x60)|1|
+|3|Nuts and bolts M5|25|
+|4|Nuts and bolts M4|20|
+|5|Aluminium rod(l=40cm,d=6mm)|3|
+|6|Acrylic sheet(6mm,6x9cm)|1|
+|7|Nylon pipe(l=30cm,d=8mm)|1|    
+|8|Servo motor|1|
+|9|DC motor|1|
+|10|Piano|1|                                                                   
