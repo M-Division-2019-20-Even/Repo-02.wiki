@@ -33,4 +33,8 @@ step 1: START.
 step 2: DC motor rotates clockwise and anti-clockwise.DC motor rotatory motion is converted into linear motion of moving unit. While DC motor rotating clockwise or anti-clockwise make the moving unit to cover 'x' distance of piano.            
 step 3: Servo motor moves the finger 't' degrees down to press the piano key and moves up to its original position.Finger hits the piano key after covering the distance 'y'(distance between two keys of piano).                                   
 step 4: Step 2 and step 3 continuously runs to play a tune.                                                               
-step 5: STOP.                                                                                                                    
+step 5: STOP.                                                                                                               
+# CIRCUITS                                                                                                              
+### SUB-SYSTEM:PLAYING UNIT.
+### SUB-SYSTEM:DRIVING UNIT.
+### ENTIRE SYSTEM.                                                                                                                 
