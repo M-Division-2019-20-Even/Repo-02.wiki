@@ -56,4 +56,6 @@ step 5: STOP.
 |10|Piano|1|             
 |11|Wire(l=40cm)|1|      
 |12|Ardino mega 2560|1|
-|13|2 way relay module|1|                                                
+|13|2 way relay module|1|                 
+|14|5V adapter|1|
+|15|12V adapter|1|                              
