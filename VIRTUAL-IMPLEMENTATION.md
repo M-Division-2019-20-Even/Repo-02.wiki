@@ -59,3 +59,4 @@ step 5: STOP.
 |13|2 way relay module|1|                 
 |14|5V adapter|1|
 |15|12V adapter|1|                              
+|16|Bread board|1|
