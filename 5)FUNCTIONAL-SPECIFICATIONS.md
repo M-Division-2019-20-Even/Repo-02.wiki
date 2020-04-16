@@ -7,4 +7,4 @@
 |3|Driving Unit|It drives the moving unit which further moves the playing unit.|
 |||It has a arm which is connected to moving unit which helps to move the moving unit.|
 |4|Playing Unit|It plays the piano keys by moving up and down.|
-|||It moves left and right and vice-versa with moving unit.|
+|||It moves left to right and vice-versa with moving unit.|
