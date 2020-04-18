@@ -22,5 +22,3 @@
 |6|Acrylic sheet|6mm,6cmx9cm|1|
 |7|Nylon pipe|l=30cm,d=8mm|1|               
 |8|Wire|L=40cm|1|      
-# 3-D MODELS:
-[https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/3D.zip](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/3D.zip)
