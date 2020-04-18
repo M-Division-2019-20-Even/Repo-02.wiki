@@ -35,11 +35,6 @@ step 3: Servo motor moves the finger 't' degrees down to press the piano key and
 step 4: Step 2 and step 3 continuously runs to play a tune.                                                               
 step 5: STOP.                                                                                                               
 # CIRCUITS                                                                                                              
-### SUB-SYSTEM:PLAYING UNIT.
-![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/Screenshot_20200414-185500.png)
-### SUB-SYSTEM:DRIVING UNIT.
-![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/Screenshot_20200414-185454.png)
-### ENTIRE SYSTEM.                            
 ![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/Screenshot_20200414-185424.png)              
 # BILL OF MATERIALS.
 |Sl.No|Material|Quantity|
