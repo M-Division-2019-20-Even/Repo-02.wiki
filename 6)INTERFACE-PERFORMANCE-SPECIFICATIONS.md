@@ -40,7 +40,7 @@
 |Driving unit|Playing unit|moving unit|Base|
 |-|-|-|-|
 |Material interaction|No|No|No|
-|Data interaction|Yes|Yes|No|
+|Data interaction|No|Yes|No|
 |Spatial interaction|No|Yes|No|
 ### 
 |Driving unit|Playing unit|moving unit|Base|
