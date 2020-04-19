@@ -16,6 +16,23 @@
 ![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/Screenshot_20200419-144923.png)
 ### System                                                                                        
 ![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/Screenshot_20200419-145825.png)
+# ALGORITHM
+step 1: Start [Main supply to be given]
+step 2: If started, goto step 4 and step 5.
+step 3: Else goto step 6.
+step 4:[Description and initialization]
+       int ledPin=13 [select the pin for the LED]                                                                            
+       pinMode(ledPin,OUTPUT) [declared the ledPin as an output]                                                          
+       servo1.write(110) [put finger at starting position]                                                                 
+       servo2.write(71) [position slider at starting position]
+       servo3.write(slidepos) [move the slider servo to key position]                                                    
+       servo1.write(85) [move finger down and press the key]                                                              
+       servo2.write(110) [pick the finger back up]                                                                      
+step 5: voiod loop()                                                                                                
+        {                                                     
+          playkey(slidepos) [in loop play key function is called to play the tune]                                         
+        }                                                                                                               
+step 6: Stop [off the main]                                             
 # BILL OF MATERIALS.
 |Sl.No|Material|Specifications|Quantity|
 |-|-|-|-|
