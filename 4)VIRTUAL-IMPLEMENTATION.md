@@ -15,7 +15,7 @@
 ### Playing Unit
 ![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/Screenshot_20200419-144923.png)
 ### System                                                                                        
-![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/Screenshot_20200414-185424.png)              
+![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/Screenshot_20200419-145825.png)
 # BILL OF MATERIALS.
 |Sl.No|Material|Specifications|Quantity|
 |-|-|-|-|
