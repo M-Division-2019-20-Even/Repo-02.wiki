@@ -33,7 +33,16 @@
 ||{|                                                     
 ||playkey(slidepos) [in loop play key function is called to play the tune]|                                         
 ||}|                                                                                                               
-|step 6|Stop [off the main]|                                             
+|step 6|Stop [off the main]|      
+# MOTOR SIZING AND BATTERY SIZING
+|SlNo|Motor|Number|rpm used|Purpose of use|
+|-|-|-|-|-|
+|1|Servo motor|2|-|used for moving the moving unit|
+|||||used for pressing the piano key|
+### 
+|SlNo|Actuator used|Number|Source|Battery required|Specification|Duration|
+|-|-|-|-|-|-|-|
+|1|Servo motor|1|Battrey|9v,5Ah|16.67h|                                       
 # BILL OF MATERIALS.
 |Sl.No|Material|Specifications|Quantity|
 |-|-|-|-|
