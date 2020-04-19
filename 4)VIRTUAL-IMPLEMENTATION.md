@@ -42,7 +42,7 @@
 ### 
 |SlNo|Actuator used|Number|Source|Battery required|Specification|Duration|
 |-|-|-|-|-|-|-|
-|1|Servo motor|1|Battrey|9v,5Ah|16.67h|                                       
+|1|Servo motor|1|Battrey|1|9v,5Ah|16.67h|                                       
 # BILL OF MATERIALS.
 |Sl.No|Material|Specifications|Quantity|
 |-|-|-|-|
