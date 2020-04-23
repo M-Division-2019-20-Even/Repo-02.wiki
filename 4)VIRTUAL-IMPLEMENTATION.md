@@ -6,7 +6,7 @@
 ###  SUB-SYSTEM:PLAYING UNIT.
 ![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/IMG_20200414_153649720.jpg)
 ###  SUB-SYSTEM:DRIVING UNIT.
-![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/IMG_20200414_154156589.jpg)
+![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/Screenshot%20(8).png)
 ###  SYSTEM:
 ![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/IMG_20200414_153250735.jpg)                                                                                           
 # CIRCUITS                
