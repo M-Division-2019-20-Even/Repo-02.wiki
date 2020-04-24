@@ -55,4 +55,10 @@
 |5|Aluminium rod|l=40cm,d=6mm3|
 |6|Acrylic sheet|6mm,6cmx9cm|1|
 |7|Nylon pipe|l=30cm,d=8mm|1|               
-|8|Wire|L=40cm|1|      
+|8|Wire|L=40cm|1|     
+|||Male-Male|10| 
+|9|Ardino|Mega 2560||1|
+|10|Servo motor|Toy servo|1|
+|||Metal servo|1|
+|11|Piano||1|
+|12|Beard board||1|
