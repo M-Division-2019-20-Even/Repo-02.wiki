@@ -52,7 +52,7 @@
 |2|Foam sheet|Thickness=12mm Dimensions=60cmx60cm|1|
 |3|Nuts and bolts|M5,50mm|25|
 |4|Nuts and bolts|M4,75mm|20|
-|5|Aluminium rod|l=40cm,d=6mm3|
+|5|Aluminium rod|l=40cm,d=6mm|3|
 |6|Acrylic sheet|6mm,6cmx9cm|1|
 |7|Nylon pipe|l=30cm,d=8mm|1|               
 |8|Wire|L=40cm|1|     
