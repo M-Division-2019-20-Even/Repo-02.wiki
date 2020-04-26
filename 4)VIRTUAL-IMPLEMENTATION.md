@@ -15,7 +15,7 @@
 ### Playing Unit
 ![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/Screenshot_20200419-144923.png)
 ### System                                                                                        
-![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/Screenshot_20200419-145825.png)
+![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/WhatsApp%20Image%202020-04-25%20at%2018.42.05.jpeg)
 # 3D MODELS ZIP FILE
 [https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/3D.zip](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/3D.zip)
 # ALGORITHM
