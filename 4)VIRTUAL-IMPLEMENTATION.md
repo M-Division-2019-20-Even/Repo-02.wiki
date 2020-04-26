@@ -50,7 +50,8 @@
    T=mxgxr                                                                                               
    T=0.02x9.8x0.07                                                                                     
    T=0.01372x1.5(FACTOR OF SAFETY)                                                                              
-   T=.02058N                                                                                
+   T=.02058N                                                                                                 
+   Hence,torque required=0.02058N                                                                      
 # BATTERY SIZING
 CURRENT REQUIRED FOR METAL SERVO=980mA                                                                                                                                                                         
 CURRENT REQUIRED FOR TOY SERVO=70mA                     
