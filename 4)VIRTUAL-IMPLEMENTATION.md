@@ -52,8 +52,8 @@
    T=0.01372x1.5(FACTOR OF SAFETY)                                                                              
    T=.02058N                                                                                
 # BATTERY SIZING
-CURRENT REQUIRED FOR METAL SERVO=                                                                                                
-CURRENT REQUIRED FOR TOY SERVO=
+CURRENT REQUIRED FOR METAL SERVO=980mA                                                                                                                                                                         
+CURRENT REQUIRED FOR TOY SERVO=70mA                     
 # BILL OF MATERIALS.
 |Sl.No|Material|Specifications|Quantity|
 |-|-|-|-|
