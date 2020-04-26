@@ -36,15 +36,24 @@
 ||playkey(slidepos) [in loop play key function is called to play the tune]|                                         
 ||}|                                                                                                               
 |step 6|Stop [off the main]|      
-# MOTOR SIZING AND BATTERY SIZING
-|SlNo|Motor|Number|rpm used|Purpose of use|
-|-|-|-|-|-|
-|1|Servo motor|2|-|used for moving the moving unit|
-|||||used for pressing the piano key|
-### 
-|SlNo|Actuator used|Number|Source|Battery required|Specification|Duration|
-|-|-|-|-|-|-|-|
-|1|Servo motor|1|Battrey|1|9v,5Ah|16.67h|                                       
+# MOTOR SIZING
+   We will need 2 servo motors.1 metal servo and another toy servo.
+   ### METAL SERVO
+   T=F*r
+   T=m*g*r
+   T=0.2*9.8*0.1
+   T=0.196*1.5(FACTOR OF SAFETY)
+   T=0.294N
+   Hence,torque required=0.294N 
+   ### TOY SERVO
+   T=F*r
+   T=m*g*r
+   T=0.02*9.8*0.07
+   T=0.01372*1.5(FACTOR OF SAFETY)
+   T=.02058N
+# BATTERY SIZING
+CURRENT REQUIRED FOR METAL SERVO=
+CURRENT REQUIRED FOR TOY SERVO=
 # BILL OF MATERIALS.
 |Sl.No|Material|Specifications|Quantity|
 |-|-|-|-|
