@@ -43,18 +43,18 @@
    T=mxgxr                                                                                         
    T=0.2x9.8x0.1                                                                      
    T=0.196x1.5(FACTOR OF SAFETY)                                                         
-   T=0.294N                                                                 
-   Hence,torque required=0.294N                                                 
+   T=0.294Nm                                                                 
+   Hence,torque required=0.294Nm                                                 
    ### TOY SERVO
    T=Fxr                                                                                                       
    T=mxgxr                                                                                               
    T=0.02x9.8x0.07                                                                                     
    T=0.01372x1.5(FACTOR OF SAFETY)                                                                              
-   T=.02058N                                                                                                 
-   Hence,torque required=0.02058N                                                                      
+   T=.02058Nm                                                                                                 
+   Hence,torque required=0.02058Nm                                                                      
 # BATTERY SIZING
-CURRENT REQUIRED FOR METAL SERVO=980mA                                                                                                                                                                         
-CURRENT REQUIRED FOR TOY SERVO=70mA                     
+CURRENT REQUIRED FOR METAL SERVO=250mAx1x2=500mA                                                                                                                                                                      
+CURRENT REQUIRED FOR TOY SERVO=250mAx1x2=500mA                     
 # BILL OF MATERIALS.
 |Sl.No|Material|Specifications|Quantity|
 |-|-|-|-|
