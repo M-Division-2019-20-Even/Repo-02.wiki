@@ -53,8 +53,8 @@
    T=.02058Nm                                                                                                 
    Hence,torque required=0.02058Nm                                                                      
 # BATTERY SIZING
-CURRENT REQUIRED FOR METAL SERVO=550mAx1x2=1100mA                                                                                                                                                                      
-CURRENT REQUIRED FOR TOY SERVO=250mAx1x2=500mA                     
+CURRENT REQUIRED FOR METAL SERVO(MG-90)=550mAx1x2=1100mA                                                                                                                                                                      
+CURRENT REQUIRED FOR TOY SERVO(SG-90)=250mAx1x2=500mA                     
 # BILL OF MATERIALS.
 |Sl.No|Material|Specifications|Quantity|
 |-|-|-|-|
