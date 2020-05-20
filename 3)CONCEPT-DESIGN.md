@@ -11,12 +11,12 @@
 |7|Tune should be played twice|
 ### 2.2 Function Tree
 ### MUSICAL BOT
-|HANDLE TOOLS|HANDLE KEYS|LOOPS|
+|HANDLE TOOLS|HANDLE KEYS|MOVEMENT|
 |-|-|-|
-|One arm,four fingers|Tools should play the keys|Tune to be played twice|
-|Base|Tool should press the keys properly|.|
-|Arm should come back to original position|Particular key to be pressed|.|
-|Arm should move across the piano|.|.|
+|One arm,one finger|Arm should press the key properly|Arm should move left and right|
+|Base|Arm should press particular key|Finger should move left and right|
+|Arm should come back to original position||Finger should move u and down|
+|Arm should move across the piano|| |
 ### 2.3 Function Clustering
 ### MUSICAL BOT
 |Tool handling unit|Key handling unit|Coding system|
