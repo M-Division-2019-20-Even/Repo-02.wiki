@@ -15,8 +15,8 @@
 |-|-|-|
 |One arm,one finger|Arm should press the key properly|Arm should move left and right|
 |Base|Arm should press particular key|Finger should move left and right|
-|Arm should come back to original position||Finger should move u and down|
-|Arm should move across the piano|| |
+|Arm should come back to original position|-|Finger should move u and down|
+|Arm should move across the piano|-|-|
 ### 2.3 Function Clustering
 ### MUSICAL BOT
 |Tool handling unit|Key handling unit|Coding system|
