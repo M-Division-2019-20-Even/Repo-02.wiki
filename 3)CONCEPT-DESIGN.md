@@ -19,15 +19,18 @@
 |Arm should move across the piano|-|-|
 ### 2.3 Function Clustering
 ### MUSICAL BOT
-|Tool handling unit|Key handling unit|Coding system|
-|-|-|-|
-|One arm,four fingers|Arm should move across the piano|Tune should be played twice|
-|Arm should come back to original position|Particular key should be pressed|.|
-|Arm should press the key properly|.|.|
+|DRIVING UNIT|MOVING UNIT|PLAYING UNIT|BASE|
+|-|-|-|-|
+|Arm should move left and right|One arm|One finger|Base|
+|Finger should move left and right|Arm move across the piano|Arm should come back to its original position|-|
+|-|Finger should move left and right|Arm should press particular key|-|
+|-|-|Arm should press the key properly|-|
+|-|-|Finger should move up and down|-|
 ### sub-system identified
-1. Tool handling unit.
-2. Key handling unit.
-3. Coding system.
+1. DRIVING UNIT
+2. MOVING UNIT
+3. PLAYING UNIT
+4. BASE
 ### MORPHOLOGICAL CHART
 ![](https://github.com/M-Division-2019-20-Even/Repo-02/blob/master/Screenshot%20(2).png)
 ### CONCEPT1
